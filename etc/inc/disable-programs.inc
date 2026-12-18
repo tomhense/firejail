@@ -245,6 +245,8 @@ blacklist ${HOME}/.cache/torbrowser
 blacklist ${HOME}/.cache/transmission
 blacklist ${HOME}/.cache/trivalent
 blacklist ${HOME}/.cache/ueberzugpp
+blacklist ${HOME}/.cache/umu
+blacklist ${HOME}/.cache/umu-protonfixes
 blacklist ${HOME}/.cache/ungoogled-chromium
 blacklist ${HOME}/.cache/virt-manager
 blacklist ${HOME}/.cache/vivaldi
@@ -1127,6 +1129,7 @@ blacklist ${HOME}/.local/share/terasology
 blacklist ${HOME}/.local/share/torbrowser
 blacklist ${HOME}/.local/share/totem
 blacklist ${HOME}/.local/share/tuir
+blacklist ${HOME}/.local/share/umu
 blacklist ${HOME}/.local/share/uzbl
 blacklist ${HOME}/.local/share/vlc
 blacklist ${HOME}/.local/share/vpltd

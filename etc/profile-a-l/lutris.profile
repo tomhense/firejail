@@ -19,6 +19,7 @@ noblacklist ${HOME}/.cache/winetricks
 noblacklist ${HOME}/.config/MangoHud
 noblacklist ${HOME}/.config/lutris
 noblacklist ${HOME}/.local/share/lutris
+noblacklist ${HOME}/.local/share/umu
 #noblacklist ${HOME}/.wine
 noblacklist /tmp/.wine-*
 # Don't block access to /sbin and /usr/sbin to allow using ldconfig. Otherwise
