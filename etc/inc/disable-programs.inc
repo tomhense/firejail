@@ -273,6 +273,7 @@ blacklist ${HOME}/.claws-mail
 blacklist ${HOME}/.clion*
 blacklist ${HOME}/.cliqz
 blacklist ${HOME}/.clonk
+blacklist ${HOME}/.codex
 blacklist ${HOME}/.config/0ad
 blacklist ${HOME}/.config/1Password
 blacklist ${HOME}/.config/2048-qt
@@ -285,11 +286,13 @@ blacklist ${HOME}/.config/Bitcoin
 blacklist ${HOME}/.config/Bitwarden
 blacklist ${HOME}/.config/Brackets
 blacklist ${HOME}/.config/BraveSoftware
+blacklist ${HOME}/.config/ChatGPT
 blacklist ${HOME}/.config/Clementine
 blacklist ${HOME}/.config/ClipGrab
 blacklist ${HOME}/.config/Code
 blacklist ${HOME}/.config/Code - OSS
 blacklist ${HOME}/.config/Code Industry
+blacklist ${HOME}/.config/Codex
 blacklist ${HOME}/.config/Cryptocat
 blacklist ${HOME}/.config/Debauchee/Barrier.conf
 blacklist ${HOME}/.config/Dharkael
